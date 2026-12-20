@@ -1,0 +1,13 @@
+# File generati (anteprime, video lavorati, consegne)
+output/
+
+# Impostazioni personali di Claude Code e segreti
+.claude/settings.local.json
+.env
+.env.*
+
+# Python / sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
