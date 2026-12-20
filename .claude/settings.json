@@ -11,7 +11,6 @@
       "Bash(ls:*)",
       "Bash(date:*)",
       "Bash(ffprobe:*)",
-      "Bash(python3 .claude/skills/video-ai/scripts/media.py:*)",
       "Bash(higgsfield model:*)",
       "Bash(higgsfield workflow:*)",
       "Bash(higgsfield generate cost:*)",
