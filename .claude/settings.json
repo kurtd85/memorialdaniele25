@@ -11,10 +11,7 @@
       "Bash(ls:*)",
       "Bash(date:*)",
       "Bash(ffprobe:*)",
-      "Bash(python3 .claude/skills/torneo-burraco/scripts/torneo.py:*)",
       "Bash(python3 .claude/skills/video-ai/scripts/media.py:*)",
-      "Bash(python3 .claude/skills/sito-web/scripts/controlla_sito.py:*)",
-      "Bash(node .claude/skills/sito-web/scripts/anteprima.mjs:*)",
       "Bash(higgsfield model:*)",
       "Bash(higgsfield workflow:*)",
       "Bash(higgsfield generate cost:*)",
@@ -68,20 +65,6 @@
       "Read(./.env)",
       "Read(./.env.*)",
       "Read(~/.ssh/**)"
-    ]
-  },
-  "hooks": {
-    "PostToolUse": [
-      {
-        "matcher": "Edit|Write|MultiEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/controlla_html.py\"",
-            "timeout": 15
-          }
-        ]
-      }
     ]
   }
 }

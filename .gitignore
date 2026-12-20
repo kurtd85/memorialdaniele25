@@ -1,7 +1,4 @@
-# Dati personali del torneo (nomi, telefoni, risultati): mai su un repository pubblico
-dati-torneo/
-
-# File generati (stampe, anteprime, video lavorati)
+# File generati (anteprime, video lavorati, consegne)
 output/
 
 # Impostazioni personali di Claude Code e segreti
